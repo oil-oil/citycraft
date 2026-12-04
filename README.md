@@ -25,3 +25,9 @@ npx skills add oil-oil/citycraft
 ```
 
 安装后由宿主重新加载 Skill。
+## 延伸阅读
+
+关于品牌官网视觉方向与 AI 界面设计的拆解，可以参考 [Oil Book](https://book.oiloil.org/?utm_source=github&utm_medium=referral&utm_campaign=citycraft-readme)：
+
+- [《怎样用 AI 做出有艺术感的官网：Oil Art Landing 实现思路分享》](https://book.oiloil.org/blog/oil-art-landing?utm_source=github&utm_medium=referral&utm_campaign=citycraft-readme)
+- [《如何使用 AI 做出有高级感的设计》](https://book.oiloil.org/articles/ai-ui-design?utm_source=github&utm_medium=referral&utm_campaign=citycraft-readme)
